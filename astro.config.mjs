@@ -27,6 +27,7 @@ export default defineConfig({
       studioBasePath: '/studio',
     }),
     react(),
-    sitemap(),
+     // The Studio (/studio) is an editing tool, not a public page.
+    sitemap({ filter: (page) => !page.includes('/studio') }),
   ],
 });
