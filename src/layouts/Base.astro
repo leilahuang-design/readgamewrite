@@ -74,5 +74,12 @@ const ogImage = image ? new URL(image, SITE.url).href : undefined;
       <slot />
     </main>
     <Footer instagramUrl={settings.instagramUrl} threadsUrl={settings.threadsUrl} />
+<!-- Cloudflare Web Analytics -->
+    <script
+      is:inline
+      type="module"
+      src="https://static.cloudflareinsights.com/beacon.min.js"
+      data-cf-beacon='{"token": "7c84175615b04136ae4f855783899ff1"}'></script>
+    <!-- End Cloudflare Web Analytics -->
   </body>
 </html>
